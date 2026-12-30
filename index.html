@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="it" data-l="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A due passi dal lago</title>
+<meta name="description" content="Guida per gli ospiti della casa vacanze A due passi dal lago, Serradifalco.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#ad4b19">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icona-192.png">
+<link rel="apple-touch-icon" href="icona-192.png">
+
+<style>
+@font-face{font-family:Gabarito;font-weight:600;font-display:swap;src:url(font/gabarito-600.woff2) format("woff2")}
+@font-face{font-family:Gabarito;font-weight:800;font-display:swap;src:url(font/gabarito-800.woff2) format("woff2")}
+@font-face{font-family:Figtree;font-weight:400;font-display:swap;src:url(font/figtree-400.woff2) format("woff2")}
+@font-face{font-family:Figtree;font-weight:600;font-display:swap;src:url(font/figtree-600.woff2) format("woff2")}
+html:not(.aperta) .osp{display:none!important}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1d120c);--ink:light-dark(#2a1710,#fbeee4);--soft:light-dark(#fff0c9,#3a2714);--link:light-dark(#a34516,#ffb27f);--wall:#ad4b19;--sun:#ffd05c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Gabarito,system-ui,sans-serif;font-weight:800;line-height:1.06;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,5vw,46px)}h3{font-size:26px}
+p{margin:0;max-width:62ch}img{display:block;width:100%;object-fit:cover}
+a{color:var(--link)}:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.band{padding:clamp(40px,6vw,76px) max(20px,calc((100vw - 1160px)/2))}
+[data-l=it] [lang=en],[data-l=en] [lang=it]{display:none!important}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.tenda{height:46px;background:repeating-linear-gradient(90deg,#ffd05c 0 26px,#fff6dc 26px 52px);-webkit-mask:radial-gradient(circle at 13px 33px,#000 13px,#0000 13.5px) 0 0/26px 100%,linear-gradient(#000 0 0) 0 0/100% 33px no-repeat;mask:radial-gradient(circle at 13px 33px,#000 13px,#0000 13.5px) 0 0/26px 100%,linear-gradient(#000 0 0) 0 0/100% 33px no-repeat}
+header{background:var(--wall);color:#fff}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,5vw,64px);align-items:center;padding-block:20px 48px}
+.hero h1{font-size:clamp(42px,7vw,72px);margin:18px 0 14px}
+.hero img{height:min(68vh,560px);border-radius:6px;object-position:50% 40%}
+.lingua{display:inline-flex;border:2px solid #fff;border-radius:99px;overflow:hidden}
+.lingua button{border:0;background:none;color:#fff;font:600 16px Figtree,sans-serif;min-height:44px;padding:0 18px;cursor:pointer}
+.lingua [aria-pressed=true]{background:#fff;color:#8a3a12}
+.grande{margin-left:8px;border:2px solid #fff;border-radius:99px;background:none;color:#fff;font:600 16px Figtree,sans-serif;min-height:48px;padding:0 18px;cursor:pointer;vertical-align:top}.grande[aria-pressed=true]{background:#fff;color:#8a3a12}
+.xl body{zoom:1.2}
+.orari{display:flex;flex-wrap:wrap;gap:12px 36px;margin-top:26px}
+.orari b{display:block;font:800 44px/1 Gabarito,sans-serif;color:var(--sun)}
+@media(max-width:680px){.hero{grid-template-columns:minmax(0,1fr)}.hero img{height:46vh}}
+</style>
+<header>
+<div class="tenda"></div>
+<div class="band hero">
+<div>
+<div class="lingua" role="group" aria-label="Lingua / Language"><button id="b-it" aria-pressed="true">Italiano</button><button id="b-en" aria-pressed="false">English</button></div>
+<button id="b-grande" class="grande" aria-pressed="false"><span lang="it">Testo grande</span><span lang="en">Large text</span></button>
+<h1>A due passi dal lago</h1>
+<p><span lang="it">Benvenuti! Qui trovate quello che serve per sentirvi a casa, dal vostro arrivo all'ultimo caffè.</span><span lang="en">Welcome! Here is what you need to feel at home, from your arrival to your last coffee.</span></p>
+<div class="orari">
+<div><b>11:00</b><span lang="it">Check-in, di solito</span><span lang="en">Usual check-in</span></div>
+<div><b>11:00</b><span lang="it">Check-out, di solito</span><span lang="en">Usual check-out</span></div>
+</div>
+<p style="margin-top:16px"><span lang="it">L'orario preciso lo decidiamo insieme: scriveteci prima di arrivare.</span><span lang="en">We agree the exact time together: message us before you arrive.</span></p>
+</div>
+<img src="img/facciata.jpg" alt="La facciata arancione della casa, con due balconi e tende a righe">
+</div>
+</header>
+
+<style>
+.vai{display:flex;overflow-x:auto;gap:8px;padding:14px max(20px,calc((100vw - 1160px)/2));background:var(--sun)}
+.vai a{flex:none;color:#2a1710;font-weight:600;text-decoration:none;min-height:44px;padding:9px 16px;border-radius:99px;background:#fff6dc}
+</style>
+<nav class="vai" aria-label="Sezioni">
+<a href="#arrivare"><span lang="it">Arrivare</span><span lang="en">Getting here</span></a>
+<a href="#scrivici"><span lang="it">Scrivici</span><span lang="en">Message us</span></a>
+<a href="#casa"><span lang="it">La casa</span><span lang="en">The house</span></a>
+<a href="#cucina"><span lang="it">Cucina</span><span lang="en">Kitchen</span></a>
+<a href="#bagni"><span lang="it">Bagni</span><span lang="en">Bathrooms</span></a>
+<a href="#rifiuti"><span lang="it">Rifiuti</span><span lang="en">Waste</span></a>
+<a href="#pratica"><span lang="it">Acqua e luce</span><span lang="en">Water and power</span></a>
+<a href="#regole"><span lang="it">Regole</span><span lang="en">Rules</span></a>
+<a href="#mangiare"><span lang="it">Mangiare</span><span lang="en">Eating</span></a>
+<a href="#gite"><span lang="it">Gite</span><span lang="en">Day trips</span></a>
+<a href="#lago"><span lang="it">Il lago</span><span lang="en">The lake</span></a>
+<a href="#partenza"><span lang="it">Partenza</span><span lang="en">Leaving</span></a>
+<a href="#emergenze"><span lang="it">Emergenze</span><span lang="en">Emergencies</span></a>
+</nav>
+
+<style>
+.ind{font:800 clamp(28px,5vw,42px)/1.1 Gabarito,sans-serif;margin:16px 0 18px}
+.fatti dt{font:600 22px/1.2 Gabarito,sans-serif}.fatti dd{margin:4px 0 20px}.fatti{margin:0}
+</style>
+<section class="band" id="arrivare" style="background:var(--soft)"><div class="due" style="align-items:start">
+<div><h2><span lang="it">Come trovarci</span><span lang="en">How to find us</span></h2>
+<p class="ind">Via Farini 11<br>93010 Serradifalco (CL)</p>
+<a class="btn" href="https://maps.app.goo.gl/obPyZ7rFuyDDY7w17"><span lang="it">Apri in Google Maps</span><span lang="en">Open in Google Maps</span></a></div>
+<dl class="fatti">
+<dt><span lang="it">Parcheggio</span><span lang="en">Parking</span></dt><dd><span lang="it">Gratuito, in strada.</span><span lang="en">Free, on the street.</span></dd>
+<dt><span lang="it">Chiavi</span><span lang="en">Keys</span></dt><dd><span lang="it">Ve le consegniamo di persona. Diteci a che ora arrivate, così ci trovate ad aspettarvi.</span><span lang="en">We hand them to you in person. Tell us your arrival time so we can be there to meet you.</span> <a href="#ora"><span lang="it">Scegliete l’ora</span><span lang="en">Choose a time</span></a></dd>
+<dt><span lang="it">In treno</span><span lang="en">By train</span></dt><dd><span lang="it">Il paese ha una stazione, Serradifalco. Controllate gli orari prima di partire.</span><span lang="en">The town has its own station, Serradifalco. Check the timetable before you travel.</span> <a href="https://www.rfi.it/it/stazioni/serradifalco.html"><span lang="it">Treni in stazione</span><span lang="en">Station page</span></a></dd>
+</dl>
+</div></section>
+
+<style>
+.gente{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:24px}
+.gente>div{background:var(--soft);border-radius:6px;padding:20px}.num{font:800 30px/1.2 Gabarito,sans-serif;margin:4px 0 14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:8px 20px;margin:0 6px 6px 0;border-radius:99px;background:var(--wall);color:#fff;font-weight:600;text-decoration:none}
+.btn.wa{background:#0b6b3a}
+.moduli{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:30px clamp(24px,4vw,48px);margin-top:26px}
+.moduli>div{display:flex;flex-direction:column;gap:12px;border-top:3px solid var(--wall);padding-top:18px}
+label{display:grid;gap:5px;font-weight:600}select{font:16px Figtree,sans-serif;width:100%;min-height:48px;padding:0 12px;border:2px solid var(--link);border-radius:6px;background:var(--bg);color:var(--ink)}
+.moduli .btn{margin:auto 0 0}
+</style>
+<section class="band" id="scrivici">
+<h2><span lang="it">Avete bisogno di noi?</span><span lang="en">Need us?</span></h2>
+<div class="gente" data-seg="gente">
+<div><span lang="it"><b>I contatti li vedono solo gli ospiti.</b> Inquadrate il QR o toccate il tag che trovate in casa.</span><span lang="en"><b>Contact details are for guests only.</b> Scan the QR code or tap the tag you find in the house.</span></div>
+</div>
+<div class="osp"><h3 style="margin-top:44px"><span lang="it">Un messaggio già scritto, pronto da inviare</span><span lang="en">A ready-made message, just press send</span></h3>
+<p style="margin-top:10px"><span lang="it">Scegliete, toccate il pulsante e WhatsApp si apre con il testo pronto.</span><span lang="en">Choose, tap the button and WhatsApp opens with the text ready. We receive it in Italian and in English.</span></p>
+<label style="max-width:320px;margin-top:18px"><span lang="it">A chi scrivete?</span><span lang="en">Who to?</span><select id="chi" data-seg="chi"></select></label>
+<div class="moduli">
+<div><h3><span lang="it">A che ora arrivate?</span><span lang="en">When will you arrive?</span></h3><label><span lang="it">Ora di arrivo</span><span lang="en">Arrival time</span><select id="ora"><option>11:00</option><option>11:30</option><option>12:00</option><option>12:30</option><option>13:00</option><option>13:30</option><option>14:00</option><option>14:30</option><option selected>15:00</option><option selected>15:30</option><option>16:00</option><option>16:30</option><option>17:00</option><option>17:30</option><option>18:00</option><option>18:30</option><option>19:00</option><option>19:30</option><option>20:00</option><option>20:30</option><option>21:00</option><option>21:30</option><option>22:00</option><option>22:30</option><option>23:00</option><option>23:30</option></select></label><a class="btn wa" id="w-ora" href="#scrivici"><span lang="it">Avvisa del tuo arrivo</span><span lang="en">Tell us</span></a></div>
+<div><h3><span lang="it">Qualcosa non funziona?</span><span lang="en">Something not working?</span></h3><label><span lang="it">Cosa</span><span lang="en">What</span><select id="cosa"><option value="acqua" data-en="Hot water">Acqua calda</option><option value="clima" data-en="Air conditioning">Aria condizionata</option><option value="luce" data-en="Lights or sockets">Luce o prese</option><option value="cucina" data-en="Gas or kitchen">Gas o cucina</option><option value="lavatrice" data-en="Washing machine">Lavatrice</option><option value="scarico" data-en="Drain or water leak">Scarico o perdita d’acqua</option><option value="altro" data-en="Something else">Altro</option></select></label><label><span lang="it">Dove</span><span lang="en">Where</span><select id="dove"><option value="cucina" data-en="Kitchen and living room">Cucina e salone</option><option value="camera" data-en="Bedroom">Camera da letto</option><option value="b1" data-en="First-floor bathroom">Bagno al primo piano</option><option value="b2" data-en="En-suite bathroom">Bagno in camera</option><option value="mans" data-en="Attic">Mansarda</option><option value="fuori" data-en="Entrance or balconies">Ingresso o balconi</option></select></label><a class="btn wa" id="w-cosa" href="#scrivici"><span lang="it">Segnala il problema</span><span lang="en">Report it</span></a><p style="font-size:15px"><span lang="it">Sentite odore di gas? Non accendete nulla, aprite le finestre, uscite e chiamate il 112.</span><span lang="en">Smell gas? Do not switch anything on, open the windows, go outside and call 112.</span></p></div>
+<div><h3><span lang="it">Vi serve altro?</span><span lang="en">Need something else?</span></h3><label><span lang="it">Richiesta</span><span lang="en">Request</span><select id="serve"><option value="prima" data-en="Arrive earlier">Arrivare prima</option><option value="dopo" data-en="Leave later">Partire più tardi</option><option value="asciug" data-en="Extra towels or bed linen">Asciugamani o lenzuola in più</option><option value="consiglio" data-en="Advice on where to eat">Un consiglio su dove mangiare</option><option value="ancora" data-en="Extend our stay or come back">Prolungare o tornare</option></select></label><a class="btn wa" id="w-serve" href="#scrivici"><span lang="it">Chiedi</span><span lang="en">Ask</span></a></div>
+</div>
+</div>
+</section>
+
+<style>
+.piano{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:20px clamp(24px,4vw,56px);padding-block:30px;border-top:3px solid var(--wall);align-items:start}
+.piano:first-of-type{margin-top:30px}.piano p{margin-top:10px}
+.letto{display:inline-block;margin-top:14px;padding:6px 14px;background:var(--soft);border-radius:6px;font-weight:600}
+.foto{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;border-radius:6px}
+.foto img{flex:0 0 88%;aspect-ratio:16/10;scroll-snap-align:start;border-radius:6px}
+.manca{border:2px dashed var(--link);border-radius:6px;padding:26px 20px;color:var(--link);font-weight:600}
+@media(max-width:680px){.piano{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="casa">
+<h2><span lang="it">La casa, dall'alto in basso</span><span lang="en">The house, from top to bottom</span></h2>
+<div class="piano">
+<div><h3><span lang="it">Mansarda</span><span lang="en">Attic</span></h3>
+<p><span lang="it">Sotto il tetto c'è una mansarda abitabile, comoda per ragazzi o amici.</span><span lang="en">Under the roof is a liveable attic room, handy for kids or friends.</span></p>
+<span class="letto"><span lang="it">2 lettini singoli</span><span lang="en">2 single beds</span></span></div>
+
+</div>
+<div class="piano">
+<div><h3><span lang="it">Secondo piano: camera da letto</span><span lang="en">Second floor: bedroom</span></h3>
+<p><span lang="it">Armadio a specchio, cassettiera, luci ai lati del letto, aria condizionata e un bagno in camera.</span><span lang="en">Mirrored wardrobe, chest of drawers, bedside lights, air conditioning and an en-suite bathroom.</span></p>
+<span class="letto"><span lang="it">1 letto matrimoniale</span><span lang="en">1 double bed</span></span></div>
+<div class="foto" tabindex="0" role="region" aria-label="Foto della camera"><img src="img/camera.jpg" alt="Camera da letto matrimoniale con condizionatore"><img src="img/armadio.jpg" alt="Camera con armadio a specchio"><img src="img/vassoio.jpg" alt="Vassoio da letto con tazzine"><img src="img/como.jpg" alt="Cassettiera e specchio"></div>
+</div>
+<div class="piano">
+<div><h3><span lang="it">Primo piano: cucina e salone</span><span lang="en">First floor: kitchen and living room</span></h3>
+<p><span lang="it">Un unico ambiente con cucina, tavolo da pranzo e divano letto e aria condizionata, più il bagno con doccia. Da qui la scala porta alla camera.</span><span lang="en">One open room with kitchen, dining table and sofa bed and air conditioning, plus the bathroom with shower. The stairs here lead up to the bedroom.</span></p>
+<span class="letto"><span lang="it">1 divano letto doppio</span><span lang="en">1 double sofa bed</span></span></div>
+<div class="foto" tabindex="0" role="region" aria-label="Foto del salone"><img src="img/cucina.jpg" alt="Cucina e tavolo da pranzo"><img src="img/scala.jpg" alt="Scala interna e porta sul balcone"></div>
+</div>
+</section>
+
+<style>
+#cucina{background:var(--soft)}
+.due{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px clamp(24px,4vw,56px);align-items:center}
+.due img{aspect-ratio:4/3;border-radius:6px}
+ul{margin:18px 0 0;padding:0;list-style:none}li{padding:11px 0;border-bottom:1px solid color-mix(in srgb,var(--ink) 25%,transparent)}
+@media(max-width:680px){.due{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="cucina"><div class="due">
+<div><h2><span lang="it">La cucina</span><span lang="en">The kitchen</span></h2>
+<ul>
+<li><span lang="it">Piano cottura a gas con quattro fuochi</span><span lang="en">Four-burner gas hob</span></li>
+<li><span lang="it">Forno e cappa</span><span lang="en">Oven and extractor hood</span></li>
+<li><span lang="it">Frigorifero con congelatore</span><span lang="en">Fridge with freezer</span></li>
+<li><span lang="it">Bollitore elettrico e utensili da cucina</span><span lang="en">Electric kettle and cooking utensils</span></li>
+<li><span lang="it">Lavatrice in casa</span><span lang="en">Washing machine in the house</span></li>
+</ul>
+<p style="margin-top:18px"><span lang="it"><b>Il gas di solito è disattivato.</b> Prima di usare i fornelli chiedete a noi. Se è attivo, chiudete le manopole prima di uscire o andare a dormire.</span><span lang="en"><b>The gas is usually switched off.</b> Ask us before using the hob. If it is on, turn off the knobs before you go out or to bed.</span></p></div>
+<img src="img/fornelli.jpg" alt="Piano cottura, lavello e utensili">
+</div></section>
+
+<style>
+.bagni{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:26px;max-width:820px}
+.bagni img{aspect-ratio:3/4;border-radius:6px}.bagni figure{margin:0}.bagni figcaption{padding-top:10px;font-weight:600}
+</style>
+<section class="band" id="bagni">
+<h2><span lang="it">Due bagni</span><span lang="en">Two bathrooms</span></h2>
+<div class="bagni">
+<figure><img src="img/bagno-doccia.jpg" alt="Bagno con box doccia e lavabo"><figcaption><span lang="it">Primo piano, accanto alla cucina: con doccia</span><span lang="en">First floor, next to the kitchen: with shower</span></figcaption></figure>
+<figure><img src="img/bagno-bidet.jpg" alt="Bagno con bidet, lavabo e scaldabagno"><figcaption><span lang="it">Secondo piano, in camera: con bidet e scaldabagno</span><span lang="en">Second floor, in the bedroom: with bidet and water heater</span></figcaption></figure>
+</div>
+</section>
+
+<style>
+.tre{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px clamp(24px,4vw,48px);margin-top:26px}
+.oggi{background:var(--wall);color:#fff;border-radius:6px;padding:22px;margin-top:22px}.oggi p:last-child{font:800 clamp(28px,5vw,40px)/1.1 Gabarito,sans-serif;margin-top:6px}
+.gg{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;align-items:center;padding:9px 0;border-bottom:1px solid color-mix(in srgb,var(--ink) 25%,transparent)}.gg>span{display:flex;flex-wrap:wrap;gap:6px}
+.gg i{font-style:normal;font-weight:600;padding:4px 12px;border-radius:99px;color:#fff}.m{background:#6d3b2a}.g{background:#59616a}.v{background:#1f7030}.gg .a{background:#cfe0fb;color:#1d2c4a}
+</style>
+<section class="band" id="rifiuti"><h2><span lang="it">Rifiuti: cosa mettere fuori</span><span lang="en">Waste: what to put out</span></h2>
+<div class="due" style="align-items:start;margin-top:4px"><div><div class="oggi"><p id="quando"></p><p id="cosafuori" role="status"></p></div>
+<ul><li><span lang="it">I contenitori per separare i rifiuti sono sul balcone.</span><span lang="en">The bins for sorting are on the balcony.</span></li><li><span lang="it">Il sacchetto si cala dal balcone con la corda.</span><span lang="en">Lower the bag from the balcony on the rope.</span></li><li><span lang="it">Si mette fuori dalle 21:00 della sera prima alle 6:00 del giorno di raccolta.</span><span lang="en">Put it out between 9 pm the evening before and 6 am on collection day.</span></li></ul></div>
+<div style="margin-top:22px"><h3 style="margin-bottom:8px"><span lang="it">Giorni di raccolta</span><span lang="en">Collection days</span></h3><div class="gg"><b><span lang="it">Lunedì</span><span lang="en">Monday</span></b><span><i class="m"><span lang="it">Umido</span><span lang="en">Food waste</span></i><i class="a"><span lang="it">Pannolini</span><span lang="en">Nappies</span></i></span></div><div class="gg"><b><span lang="it">Martedì</span><span lang="en">Tuesday</span></b><span><i class="g"><span lang="it">Plastica</span><span lang="en">Plastic</span></i><i class="v"><span lang="it">Vetro</span><span lang="en">Glass</span></i></span></div><div class="gg"><b><span lang="it">Mercoledì</span><span lang="en">Wednesday</span></b><span><i class="m"><span lang="it">Umido</span><span lang="en">Food waste</span></i><i class="a"><span lang="it">Pannolini</span><span lang="en">Nappies</span></i></span></div><div class="gg"><b><span lang="it">Giovedì</span><span lang="en">Thursday</span></b><span><i class="g"><span lang="it">Carta e cartone</span><span lang="en">Paper and card</span></i><i class="v"><span lang="it">Metalli</span><span lang="en">Metal</span></i></span></div><div class="gg"><b><span lang="it">Venerdì</span><span lang="en">Friday</span></b><span><i class="g"><span lang="it">Secco residuo</span><span lang="en">General waste</span></i><i class="a"><span lang="it">Pannolini</span><span lang="en">Nappies</span></i></span></div><div class="gg"><b><span lang="it">Sabato</span><span lang="en">Saturday</span></b><span><i class="m"><span lang="it">Umido</span><span lang="en">Food waste</span></i><i class="a"><span lang="it">Pannolini</span><span lang="en">Nappies</span></i></span></div><div class="gg"><b><span lang="it">Domenica</span><span lang="en">Sunday</span></b><span><span lang="it">Nessuna raccolta</span><span lang="en">No collection</span></span></div></div></div></section>
+
+<section class="band" id="pratica" style="background:var(--soft)"><h2><span lang="it">Acqua, luce e biancheria</span><span lang="en">Water, power and linen</span></h2><div class="tre"><div><h3><span lang="it">Acqua calda</span><span lang="en">Hot water</span></h3><p style="margin-top:8px"><span lang="it">Lo scaldabagno resta sempre acceso: non spegnetelo, neanche alla partenza.</span><span lang="en">The water heater always stays on: please do not turn it off, even when you leave.</span></p></div><div><h3><span lang="it">È saltata la luce?</span><span lang="en">Power gone off?</span></h3><p style="margin-top:8px" data-seg="luce"><span lang="it">Inquadrate il QR in casa per vedere dove si trova.</span><span lang="en">Scan the QR code in the house to see where it is.</span></p></div><div><h3><span lang="it">Perdita d’acqua?</span><span lang="en">Water leak?</span></h3><p style="margin-top:8px" data-seg="acqua"><span lang="it">Inquadrate il QR in casa per vedere dove si trova.</span><span lang="en">Scan the QR code in the house to see where it is.</span></p></div><div><h3><span lang="it">Aria condizionata</span><span lang="en">Air conditioning</span></h3><p style="margin-top:8px"><span lang="it">Ci sono due condizionatori: uno in cucina e salone, uno in camera. Spegneteli quando uscite.</span><span lang="en">There are two units: one in the kitchen and living room, one in the bedroom. Please turn them off when you go out.</span></p></div><div><h3><span lang="it">Biancheria</span><span lang="en">Bed linen</span></h3><p style="margin-top:8px"><span lang="it">Lenzuola e asciugamani li trovate già: li diamo noi.</span><span lang="en">Sheets and towels are provided.</span></p></div><div><h3><span lang="it">Internet</span><span lang="en">Internet</span></h3><p style="margin-top:8px"><span lang="it">In casa non c’è il Wi-Fi: si usa la connessione del telefono.</span><span lang="en">There is no Wi-Fi in the house: please use your mobile data.</span></p></div></div></section>
+
+<section class="band" id="regole" style="background:var(--sun);color:#2a1710">
+<h2><span lang="it">Le regole della casa</span><span lang="en">House rules</span></h2>
+<div class="tre"><div><p class="ind" style="margin:0 0 6px"><span lang="it">Non si fuma in casa</span><span lang="en">No smoking indoors</span></p><p><span lang="it">Sui balconi sì.</span><span lang="en">You can smoke on the balconies.</span></p></div><div><p class="ind" style="margin:0 0 6px">23:00 – 8:00</p><p><span lang="it">Silenzio, per rispetto dei vicini.</span><span lang="en">Quiet hours, out of respect for the neighbours.</span></p></div><div><p class="ind" style="margin:0 0 6px"><span lang="it">Animali: prima chiedete</span><span lang="en">Pets: ask us first</span></p><p><span lang="it">Valutiamo caso per caso, quindi accordatevi con noi prima di arrivare.</span><span lang="en">We decide case by case, so please agree it with us before you arrive.</span></p></div></div>
+</section>
+
+<section class="band" id="lago" style="background:light-dark(#0f5a66,#0a3d46);color:#fff"><div class="due" style="align-items:start">
+<div><h2><span lang="it">Il Lago Soprano</span><span lang="en">Lago Soprano</span></h2>
+<p style="margin:14px 0 20px"><span lang="it">È a circa 400 metri da casa in linea d’aria. È una riserva naturale regionale, tutelata per gli animali e le piante che ci vivono. Il livello dell’acqua può cambiare molto durante l’anno.</span><span lang="en">It is about 400 metres from the house as the crow flies. It is a regional nature reserve, protected for its wildlife and plants. The water level can change a lot during the year.</span></p><a class="btn" style="background:#fff;color:#0f5a66" href="https://www.google.com/maps/search/?api=1&amp;query=Riserva+Naturale+Lago+Soprano+Serradifalco"><span lang="it">Apri in Google Maps</span><span lang="en">Open in Google Maps</span></a></div>
+<div><h3><span lang="it">Nella riserva</span><span lang="en">In the reserve</span></h3><ul style="margin-top:8px"><li><span lang="it">Non si accendono fuochi</span><span lang="en">No fires</span></li><li><span lang="it">Non si campeggia</span><span lang="en">No camping</span></li><li><span lang="it">Non si raccolgono piante o rocce</span><span lang="en">No picking plants or taking rocks</span></li><li><span lang="it">Si riportano a casa i propri rifiuti</span><span lang="en">Take your litter home</span></li></ul></div>
+</div></section>
+
+<style>
+.posti{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 clamp(24px,4vw,48px);margin:8px 0 34px}
+.posti a{display:grid;padding:12px 0;min-height:44px;border-bottom:1px solid color-mix(in srgb,var(--ink) 25%,transparent);color:var(--ink);text-decoration:none}
+.posti b{font-size:19px;color:var(--link);text-decoration:underline}
+.gite{margin-top:20px}.gita{display:grid;grid-template-columns:92px minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid #ffffff55;color:#fff;text-decoration:none}
+.tp{font:800 24px/1.1 Gabarito,sans-serif;color:var(--sun)}.gita b{display:block;font-size:20px;text-decoration:underline}.gita i{display:block;height:8px;border-radius:4px;background:var(--sun);margin-top:10px}
+</style>
+<section class="band" id="mangiare"><h2><span lang="it">Mangiare e fare la spesa</span><span lang="en">Eating out and shopping</span></h2>
+<p style="margin:12px 0 28px"><span lang="it">Toccate un nome per vedere orari e strada su Google Maps.</span><span lang="en">Tap a name for opening hours and directions on Google Maps.</span></p>
+<h3><span lang="it">Pranzo e cena</span><span lang="en">Lunch and dinner</span></h3><div class="posti"><a href="https://www.google.com/maps/search/?api=1&amp;query=L%27Altarello+Serradifalco&amp;query_place_id=ChIJO2GRmR6VEBMRurmcm6X_3h8"><b>L'Altarello</b><span><span lang="it">Cucina siciliana di famiglia</span><span lang="en">Family-run Sicilian cooking</span></span></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Why+Not+Serradifalco&amp;query_place_id=ChIJaya0Bf2UEBMRYRUFzzlg9Kw"><b>Why Not</b><span><span lang="it">Pizza e carne alla griglia, la sera</span><span lang="en">Pizza and grilled meat, evenings</span></span></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Casa+Vostra+Serradifalco&amp;query_place_id=ChIJLSPG02yVEBMRzGzqIys_6qo"><b>Casa Vostra</b><span><span lang="it">Pizzeria semplice ed economica</span><span lang="en">Simple, good-value pizzeria</span></span></a><a href="https://www.google.com/maps/search/?api=1&amp;query=La+Piazzetta+Serradifalco&amp;query_place_id=ChIJY34SfByVEBMRppSPC1B0ZUo"><b>La Piazzetta</b><span><span lang="it">Ristorante e pizzeria in centro</span><span lang="en">Restaurant and pizzeria in the centre</span></span></a><a href="https://www.google.com/maps/search/?api=1&amp;query=La+Locanda+Serradifalco&amp;query_place_id=ChIJ0XXMvFGSEBMReolT3GaH8z0"><b>La Locanda</b><span><span lang="it">Ristorante e pizzeria fuori paese, serve l’auto</span><span lang="en">Restaurant and pizzeria out of town, you need a car</span></span></a></div><h3><span lang="it">Colazione e dolci</span><span lang="en">Breakfast and sweets</span></h3><div class="posti"><a href="https://www.google.com/maps/search/?api=1&amp;query=Vintage+Cafe+Pasticceria+Elisa+Serradifalco&amp;query_place_id=ChIJt4n7IB2VEBMRzXIIaLIkktc"><b>Vintage Cafe Pasticceria Elisa</b><span><span lang="it">Bar e pasticceria, apre presto</span><span lang="en">Café and pastry shop, opens early</span></span></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Cocciu+d%27amuri+Serradifalco&amp;query_place_id=ChIJeTjaJfGVEBMRIDIS9RKV6lE"><b>Cocciu d'amuri</b><span><span lang="it">Pasticceria, gelati e granite</span><span lang="en">Pastries, gelato and granita</span></span></a></div><h3><span lang="it">Negozi e servizi</span><span lang="en">Shops and services</span></h3><div class="posti"><a href="https://www.google.com/maps/search/?api=1&amp;query=Conad+Serradifalco&amp;query_place_id=ChIJcy5sehuVEBMRAGJ4CFlX-sc"><b>Conad</b><span><span lang="it">Supermercato, Via Roma 50</span><span lang="en">Supermarket, Via Roma 50</span></span></a><a href="https://www.google.com/maps/search/?api=1&amp;query=ARD+Discount+Serradifalco&amp;query_place_id=ChIJu2pvjTnDEBMRnhYyiSNxNSM"><b>ARD Discount</b><span><span lang="it">Discount, Via Cavalieri di Vittorio Veneto 106</span><span lang="en">Discount supermarket, Via Cavalieri di Vittorio Veneto 106</span></span></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Farmacia+Arnone+Serradifalco&amp;query_place_id=ChIJuyexeRuVEBMRhrYjd090I14"><b>Farmacia Arnone</b><span><span lang="it">Farmacia, Via Roma 24</span><span lang="en">Pharmacy, Via Roma 24</span></span></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Farmacia+Madrice+Serradifalco&amp;query_place_id=ChIJ3dnOmhyVEBMRLkCeQFGfr9g"><b>Farmacia Madrice</b><span><span lang="it">Farmacia, Via Duca 67</span><span lang="en">Pharmacy, Via Duca 67</span></span></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Sicilbanca+Serradifalco&amp;query_place_id=ChIJRbcmmxyVEBMRcs_xp7TyvKQ"><b>Sicilbanca</b><span><span lang="it">Bancomat, Via Duca 30</span><span lang="en">Cash machine, Via Duca 30</span></span></a><a href="https://www.google.com/maps/search/?api=1&amp;query=Volo+Agip+Serradifalco&amp;query_place_id=ChIJDxYHHxyVEBMRBTyL8hEv_D0"><b>Volo Agip</b><span><span lang="it">Benzinaio, Corso Garibaldi 196</span><span lang="en">Petrol station, Corso Garibaldi 196</span></span></a></div></section>
+
+<section class="band" id="gite" style="background:light-dark(#0f5a66,#0a3d46);color:#fff"><h2><span lang="it">Gite in auto</span><span lang="en">Day trips by car</span></h2>
+<p style="margin-top:12px"><span lang="it">Tempi da casa con traffico normale. Toccate una meta per avviare il percorso.</span><span lang="en">Driving times from the house in normal traffic. Tap a place for directions.</span></p><div class="gite"><a class="gita" href="https://www.google.com/maps/dir/?api=1&amp;origin=Via+Farini+11%2C+93010+Serradifalco+CL&amp;destination=Piazza+Garibaldi%2C+Caltanissetta&amp;travelmode=driving"><span class="tp">28 min</span><span><b><span lang="it">Caltanissetta</span><span lang="en">Caltanissetta</span></b><span lang="it">Il centro storico, da Piazza Garibaldi</span><span lang="en">The old town, starting from Piazza Garibaldi</span><i style="width:42%"></i></span></a><a class="gita" href="https://www.google.com/maps/dir/?api=1&amp;origin=Via+Farini+11%2C+93010+Serradifalco+CL&amp;destination=Castello+Manfredonico%2C+Mussomeli&amp;travelmode=driving"><span class="tp">31 min</span><span><b><span lang="it">Castello di Mussomeli</span><span lang="en">Mussomeli Castle</span></b><span lang="it">Castello medievale in cima a una rupe</span><span lang="en">Medieval castle on top of a rock</span><i style="width:47%"></i></span></a><a class="gita" href="https://www.google.com/maps/dir/?api=1&amp;origin=Via+Farini+11%2C+93010+Serradifalco+CL&amp;destination=Valle+dei+Templi%2C+Agrigento&amp;travelmode=driving"><span class="tp">33 min</span><span><b><span lang="it">Valle dei Templi</span><span lang="en">Valley of the Temples</span></b><span lang="it">I templi greci di Agrigento, patrimonio UNESCO</span><span lang="en">The Greek temples of Agrigento, a UNESCO site</span><i style="width:50%"></i></span></a><a class="gita" href="https://www.google.com/maps/dir/?api=1&amp;origin=Via+Farini+11%2C+93010+Serradifalco+CL&amp;destination=Farm+Cultural+Park%2C+Favara&amp;travelmode=driving"><span class="tp">33 min</span><span><b><span lang="it">Farm Cultural Park</span><span lang="en">Farm Cultural Park</span></b><span lang="it">Arte contemporanea nei cortili di Favara</span><span lang="en">Contemporary art in the courtyards of Favara</span><i style="width:50%"></i></span></a><a class="gita" href="https://www.google.com/maps/dir/?api=1&amp;origin=Via+Farini+11%2C+93010+Serradifalco+CL&amp;destination=Scala+dei+Turchi%2C+Realmonte&amp;travelmode=driving"><span class="tp">45 min</span><span><b><span lang="it">Scala dei Turchi</span><span lang="en">Scala dei Turchi</span></b><span lang="it">La scogliera bianca sul mare. L’accesso può essere limitato: informatevi prima</span><span lang="en">The white cliff by the sea. Access may be restricted: check before you go</span><i style="width:68%"></i></span></a><a class="gita" href="https://www.google.com/maps/dir/?api=1&amp;origin=Via+Farini+11%2C+93010+Serradifalco+CL&amp;destination=Villa+Romana+del+Casale%2C+Piazza+Armerina&amp;travelmode=driving"><span class="tp">1 h 6 min</span><span><b><span lang="it">Villa Romana del Casale</span><span lang="en">Villa Romana del Casale</span></b><span lang="it">I mosaici romani di Piazza Armerina, patrimonio UNESCO</span><span lang="en">The Roman mosaics of Piazza Armerina, a UNESCO site</span><i style="width:100%"></i></span></a></div></section>
+
+<style>
+#partenza{background:var(--wall);color:#fff}.fatto{display:flex;gap:14px;align-items:center;width:100%;min-height:52px;padding:8px 0;border:0;border-bottom:1px solid #ffffff66;background:none;color:#fff;font:17px/1.4 Figtree,sans-serif;text-align:left;cursor:pointer}.fatto::before{content:"";flex:none;width:26px;height:26px;border:2px solid #fff;border-radius:6px}.fatto[aria-pressed=true]::before{content:"✓";background:var(--sun);border-color:var(--sun);color:#2a1710;font-weight:800;text-align:center;line-height:23px}
+</style>
+<section class="band" id="partenza"><div class="due" style="align-items:start">
+<h2><span lang="it">Prima di partire</span><span lang="en">Before you leave</span></h2>
+<div><p><span lang="it">Toccate ogni voce quando è fatta.</span><span lang="en">Tap each item when it is done.</span></p><button class="fatto" aria-pressed="false"><span lang="it">Luci e condizionatori spenti</span><span lang="en">Lights and air conditioning off</span></button><button class="fatto" aria-pressed="false"><span lang="it">Gas, rubinetti e finestre chiusi</span><span lang="en">Gas, taps and windows closed</span></button><button class="fatto" aria-pressed="false"><span lang="it">Armadio e cassetti vuoti</span><span lang="en">Wardrobe and drawers empty</span></button><button class="fatto" aria-pressed="false"><span lang="it">Caricabatterie presi</span><span lang="en">Chargers packed</span></button><button class="fatto" aria-pressed="false"><span lang="it">Documenti e telefono con voi</span><span lang="en">Documents and phone with you</span></button><button class="fatto" aria-pressed="false"><span lang="it">Chiavi pronte da riconsegnare a mano</span><span lang="en">Keys ready to hand back in person</span></button><p id="conto" role="status" style="margin:14px 0"></p><a class="btn wa osp" id="w-via" href="#scrivici"><span lang="it">Avvisa che siete pronti</span><span lang="en">Tell us you are ready</span></a></div>
+</div></section>
+
+<section class="band" id="recensione" style="background:var(--sun);color:#2a1710"><div class="due"><div><h2><span lang="it">Com’è andata?</span><span lang="en">How was your stay?</span></h2><p style="margin-top:14px"><span lang="it">Raccontatelo su Google: aiuta noi e chi verrà dopo di voi.</span><span lang="en">Tell others on Google: it helps us and the guests who come after you.</span></p></div><div><a class="btn" href="https://maps.app.goo.gl/obPyZ7rFuyDDY7w17"><span lang="it">Scrivi una recensione</span><span lang="en">Write a review</span></a></div></div></section>
+
+<section class="band" id="emergenze"><div class="due">
+<div><h2><span lang="it">In caso di emergenza</span><span lang="en">In an emergency</span></h2>
+<p style="margin-top:14px"><span lang="it">Ambulanza, vigili del fuoco e forze dell'ordine rispondono a un solo numero, gratuito.</span><span lang="en">Ambulance, fire brigade and police all answer on one free number.</span></p><a href="tel:112" style="font:800 clamp(88px,18vw,150px)/1 Gabarito,sans-serif;text-decoration:none;display:block;margin-top:10px">112</a></div><div><h3><span lang="it">Guardia medica</span><span lang="en">Out-of-hours doctor</span></h3><p style="margin-top:8px"><span lang="it">Per problemi non urgenti, di notte dalle 20 alle 8 e nel fine settimana. Via Sferrazza 10, Serradifalco.</span><span lang="en">For non-urgent problems, at night from 8 pm to 8 am and at weekends. Via Sferrazza 10, Serradifalco.</span><br><a href="tel:+390934931025"><b>0934 931025</b></a></p></div>
+</div></section>
+
+<footer style="background:var(--wall);color:#fff"><div class="tenda"></div><div class="band" style="padding-block:28px 40px;font:800 26px Gabarito,sans-serif">A due passi dal lago</div></footer>
+
+<script>
+{
+const root=document.documentElement,$=i=>document.getElementById(i);
+const get=k=>{try{return localStorage.getItem(k)}catch(e){}},put=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+const opts=[...document.querySelectorAll('option[data-en]')];
+for(const o of opts)o.dataset.it=o.textContent;
+const pick=(id,l)=>$(id).selectedOptions[0].dataset[l];
+const msg={
+'w-ora':()=>[`Ciao! Arriviamo alle ${$('ora').value}.`,`Hi! We will arrive at ${$('ora').value}.`],
+'w-cosa':()=>[`Ciao! C'è un problema. Cosa: ${pick('cosa','it')}. Dove: ${pick('dove','it')}.`,`Hi! There is a problem. What: ${pick('cosa','en')}. Where: ${pick('dove','en')}.`],
+'w-serve':()=>[`Ciao! Avremmo una richiesta: ${pick('serve','it')}. È possibile?`,`Hi! We have a request: ${pick('serve','en')}. Is it possible?`],
+'w-via':()=>['Ciao! Siamo pronti a partire. Quando possiamo riconsegnare le chiavi?','Hi! We are ready to leave. When can we hand back the keys?']};
+const links=()=>{for(const k in msg){const[i,e]=msg[k]();$(k).href=`https://wa.me/${$('chi').value}?text=`+encodeURIComponent(root.dataset.l==='en'?i+'\n\n'+e:i)}};
+const fatti=[...document.querySelectorAll('.fatto')];
+const conta=()=>{const n=fatti.filter(b=>b.getAttribute('aria-pressed')==='true').length,en=root.dataset.l==='en';$('conto').textContent=n===fatti.length?(en?'All done. Have a good trip!':'Tutto fatto. Buon viaggio!'):(en?`${n} of ${fatti.length} done`:`${n} di ${fatti.length} fatte`)};
+const segni=(get('fatti')||'').split(',');
+fatti.forEach((b,i)=>{b.setAttribute('aria-pressed',segni.includes(''+i));b.onclick=()=>{b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');put('fatti',fatti.map((x,j)=>x.getAttribute('aria-pressed')==='true'?j:'').filter(x=>x!=='').join());conta()}});
+const GIU=[[],['Umido e pannolini','Food waste and nappies'],['Plastica e vetro','Plastic and glass'],['Umido e pannolini','Food waste and nappies'],['Carta, cartone e metalli','Paper, card and metal'],['Secco residuo e pannolini','General waste and nappies'],['Umido e pannolini','Food waste and nappies']];
+const rifiuti=()=>{const q=new Intl.DateTimeFormat('en-US',{timeZone:'Europe/Rome',weekday:'short',hour:'numeric',hourCycle:'h23'}).formatToParts(new Date()),f=k=>q.find(x=>x.type===k).value,d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(f('weekday')),h=+f('hour'),en=root.dataset.l==='en'?1:0,notte=h<6;
+$('quando').textContent=notte?['Fino alle 6:00 di stamattina','Until 6 am this morning'][en]:['Stasera dalle 21:00','This evening from 9 pm'][en];
+$('cosafuori').textContent=GIU[notte?d:(d+1)%7][en]||['Niente: domani non passano','Nothing: no collection tomorrow'][en];
+if(notte&&!GIU[d].length)$('cosafuori').textContent=['Niente: oggi non passano','Nothing: no collection today'][en]};
+setInterval(rifiuti,60000);
+const set=l=>{root.dataset.l=l;root.lang=l;for(const x of['it','en'])$('b-'+x).setAttribute('aria-pressed',x===l);for(const o of opts)o.textContent=o.dataset[l];put('lingua',l);links();conta();rifiuti()};
+for(const x of['it','en'])$('b-'+x).onclick=()=>set(x);
+const xl=v=>{root.classList.toggle('xl',v);$('b-grande').setAttribute('aria-pressed',v);put('grande',v?1:0)};
+$('b-grande').onclick=()=>xl(!root.classList.contains('xl'));xl(get('grande')==='1');
+document.addEventListener('change',links);
+for(const k in msg)$(k).addEventListener('click',links);
+const PRIV='2mBjDVAEkMLFS76HfJ2S65i38dbyxp7cDWrjk1g1Q7-Er1MPgukzeN13CXd3qrdkXWA31QWrwqdZJ6vA6gQXN2TXpRQRl67wPo0ugyz-f4DMLJJJUfwmBIYsI_7Rp22df5b7x9lKZ0m9ZEIPtZP9dknf0mOQveoPcqwLoIxZXEPhjmUpZD9IrZlxoGiVyYAtYdck7XHku051zorTE-CDHEanGuGUfo2DU1r1mkQpzub685YrrGARZUdzqHzoBApb3EAPPtus7Ubj5bP6q29k5jHMbgbhg0iCYtNdrSerG2qZ6F0np-H2evNFdY8X-fJy-5c1tO0T1hjLBqow35vicN0Mj9Z45At5U3-4wI0skkrEf_lh1WBKeQln1gxqbR6uHUuAVgiKgKac9L6ydcSJVPI1tHJZqzqrdWFahuR1z1cEowBOS0nD5mpoVGTrYpbas0z_784u-6hOCMVik-UwRRfg9iq0vJY_pwMTCRCbxXcozPhpcDfZhED7JwK56j-BMjBhGlzLB8nlWWZwQ3O21xoeXbAImqHjczRIitzSeM0EYTJ6gnzUfZQqwwApahUkOkt_HwfzVsOKbMZ1cPwHBI9hgD7skx2yR0_-kd0R4wFtIOU6Z-anawC2zWpZs6mMtDS1u6p-Fw3uYkgFmkW-p8I-U9sLjnvXq_qfoYXvbsrimVLglM2SnIqj0oFKoYI32C-ZEihZYUCRfelKxsVSNG7Rnda6B0dyMY_gyZnBgSQxP-yfqlMgECGAzLia1KjBChaV1XMwJgyj7xY9LTfDXmDfk5_4-aWdZjPgn1KmquFZBgOCBSe7cQczcLpaxdH22SWDbVi2AUXLa24wTQ_eJ-h4WGUUWnKBapORxf6ZjR-iIk1GklwSPRBHixOkYWZwN0Zsh9zWWoeQ4xCnu-1fAkuCbLW9K6PrJoCgbj2Fza4Tv7Jafn-LDpR_FGsn5SVC8l4bENwFEPEvZgboAh5QyN0NU-qQu7t7mpTDXkbpEV0Jd0SXX6t9V2lhcDhaS-aJvQYJF4U_DjLmzBN_18ey-DP6_lF-7SiCf1xtQkJCfP-wRHjvMqFGEphQDSw-ZbZW7xWF8qgLoaThSSVYfr5XEqMGdRIBu1ObK9NSW2qnfatlSetTcOGEiNqJyjLuih_IhVoMCewsWp_F6C_eXjA76vCr06D-k2DnHE0NTMQmmkxpysIPNouf5asb68gEurktbTgvnMSBBygt6g_Ud6NXPJJtS6oOf1ld2sEDECAUqFbeWLQPfhlykPg3A4N6rHC2XEpz_bK-2GtZZmof3Uu4ACDCMvw73i_gSMVganuzNlYvC_ChicdqS73yHFycokiB_pf9OkRuna5NAguWT6ummGJyPjfp4aJfSvzZ24b6kZEZi0CzGMr6i-a2J08fsRkBTTTivQ4KIbUX1Rpm-983KiroKTuqcj2NLJcPtIQ_a6gREi74xw';
+const byte=x=>Uint8Array.from(atob(x.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0));
+const apri=async()=>{
+ const h=new URLSearchParams(location.hash.slice(1)),nuova=h.get('k'),k=nuova||get('chiave');
+ if(nuova){const v=h.get('s');history.replaceState(null,'',location.pathname+(v?'#'+v:''))}
+ if(k&&!root.classList.contains('aperta'))try{
+  const b=byte(PRIV),ck=await crypto.subtle.importKey('raw',byte(k),'AES-GCM',false,['decrypt']);
+  const d=JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:b.slice(0,12)},ck,b.slice(12))));
+  for(const e of document.querySelectorAll('[data-seg]'))e.innerHTML=d[e.dataset.seg];
+  root.classList.add('aperta');put('chiave',k);links();
+ }catch(e){}
+ if(nuova&&location.hash)document.getElementById(location.hash.slice(1))?.scrollIntoView();
+};
+addEventListener('hashchange',()=>{if(/(^#|&)k=/.test(location.hash))apri()});
+if('serviceWorker'in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
+const l=get('lingua');set(l==='en'||l==='it'?l:/^it/i.test(navigator.language)?'it':'en');
+apri();
+}
+</script>
+</body>
+</html>
